@@ -1,13 +1,13 @@
 context:
-  version: "0.6.2"
+  version: "0.6.3"
 
 package:
   name: spaday-webawesome
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/d4/2c/ce93aebc7da17d39b1bbdb21cf22ab1b899a2be1b640bc1fc7770df5ed36/spaday_webawesome-${{ version }}.tar.gz
-  sha256: 8db0feb25ba9d5139d8538efd277ebab536c709e56622afcc530e7bd42b04d62
+  url: https://files.pythonhosted.org/packages/ee/6f/f0a3a6c2c22207189c35d08074b739bb363bddaf4cc9a06c82e5ec60c196/spaday_webawesome-${{ version }}.tar.gz
+  sha256: 403bfef09e1fd90ee8bbdabedb323cfea6252d32d9b4e27c9e5a976fa5640c77
 
 build:
   number: 0
